@@ -1,0 +1,4 @@
+200 START 6
+300 START 6
+1000 shots 170 21
+4600 end

@@ -1,0 +1,8 @@
+200 vram
+400 vram
+500 X 6
+600 vram
+700 START 6
+800 vram
+900 shot
+900 end
