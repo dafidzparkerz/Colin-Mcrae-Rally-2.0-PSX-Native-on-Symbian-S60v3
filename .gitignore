@@ -21,6 +21,7 @@ local.env
 *.pem
 *.log
 log*.txt
+!**/test/logo.txt
 crash.txt
 prof.on
 __pycache__/
